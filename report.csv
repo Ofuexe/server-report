@@ -1,0 +1,8 @@
+name,status,cpu,owner,no_owner,high_cpu
+web-01,running,91,platform,False,True
+web-02,running,78,platform,False,False
+web-03,running,12,,True,False
+db-01,running,45,data,False,False
+db-02,stopped,0,data,False,False
+cache-01,running,83,,True,True
+batch-01,stopped,0,analytics,False,False
